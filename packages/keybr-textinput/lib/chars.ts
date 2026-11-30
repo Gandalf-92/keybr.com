@@ -10,6 +10,11 @@ export const enum Attr {
   Miss = 2,
   Garbage = 4,
   Cursor = 8,
+  /**
+   * A flag which is combined with the `Normal` or `Cursor` attribute
+   * to tell that a character occupies space but must not be shown.
+   */
+  Hidden = 16,
 }
 
 export type Char = {

@@ -40,6 +40,9 @@ const textStyles = {
     color: "var(--textinput__color)",
     backgroundColor: "var(--textinput--miss__color)",
   } satisfies CSSProperties,
+  hidden: {
+    color: "transparent",
+  } satisfies CSSProperties,
 } as const;
 
 const syntaxStyles = {
@@ -74,6 +77,9 @@ export function getTextStyle(
   },
   special: boolean,
 ): CSSProperties | undefined {
+  if ((attrs & Attr.Hidden) !== 0) {
+    return textStyles.hidden;
+  }
   switch (attrs) {
     case Attr.Normal:
     case Attr.Cursor: {

@@ -1,6 +1,6 @@
 # English
 
-Translated: 342 messages, 4749 words
+Translated: 361 messages, 4951 words
 
 Untranslated: 0 messages, 0 words
 
@@ -8,114 +8,255 @@ Untranslated: 0 messages, 0 words
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 22 messages, 207 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Letters*
 * *Volume:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* ...
 
 # Arabic
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Bulgarian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Bangla
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Catalan
 
 Translated: 310 messages, 3556 words
 
-Untranslated: 30 messages, 1171 words
+Untranslated: 49 messages, 1373 words
 
+* *Never*
+* *Always*
 * *Errors*
+* *Voice:*
 * *Zones:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Sound theme:*
+* *Dictate words*
+* *Speech speed:*
 * *Explain charts*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
 * *Relative Accuracy*
 * *Repeat each word:*
-* *The previous keys are also above the target speed*
-* *Generate lessons that resemble the specified programming lan...*
-* *Practice punctuation characters that are specific to a progr...*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Generate typing lessons from the text of a book. All keys ar...*
-* *Highlight a key that must to be pressed next. Use this optio...*
-* *<p>This indicator shows the current subset of letters used t...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
-* *Adjust the amount of basic punctuation characters added to t...*
-* *<p>This indicator can also be used to predict the remaining ...*
-* *<p>This is the accuracy indicator and the difference from th...*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
 * ...
 
 # Czech
 
 Translated: 338 messages, 4742 words
 
-Untranslated: 4 messages, 7 words
+Untranslated: 23 messages, 209 words
 
 * *Font:*
+* *Never*
+* *Always*
+* *Voice:*
 * *Syntax:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Sound theme:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* ...
 
 # Danish
 
 Translated: 331 messages, 4689 words
 
-Untranslated: 9 messages, 38 words
+Untranslated: 28 messages, 240 words
 
+* *Never*
 * *Score*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Layout:*
 * *Layouts*
 * *Position*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Multiplayer*
+* *Dictate words*
 * *Download data*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
-* *Repeat each word a number of times. Type a word for the firs...*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* ...
 
 # German
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 22 messages, 207 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Position*
 * *Alphabet:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* ...
 
 # Greek
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Esperanto
 
 Translated: 77 messages, 1126 words
 
-Untranslated: 258 messages, 3565 words
+Untranslated: 277 messages, 3767 words
 
 * *GO!*
 * *Copy*
@@ -126,74 +267,113 @@ Untranslated: 258 messages, 3565 words
 * *Books*
 * *Close*
 * *Font:*
+* *Never*
 * *Reset*
 * *Speed*
 * *Visit*
+* *Always*
 * *Errors*
 * *Typing*
+* *Voice:*
 * *Zones:*
 * *Layouts*
 * *Lessons*
-* *Lessons*
-* *Not set*
-* *Numbers*
 * ...
 
 # Spanish
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Estonian
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 23 messages, 208 words
 
 * *GO!*
 * *Font:*
+* *Never*
+* *Always*
+* *Voice:*
 * *Progress*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* ...
 
 # Persian
 
 Translated: 295 messages, 2959 words
 
-Untranslated: 45 messages, 1768 words
+Untranslated: 64 messages, 1970 words
 
 * *Books*
+* *Never*
+* *Always*
+* *Voice:*
 * *Zones:*
 * *Syntax:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Sound theme:*
 * *Top accuracy*
+* *Dictate words*
+* *Speech speed:*
 * *Explain charts*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
 * *Repeat each word:*
-* *Keyboard hardware emulates layout*
-* *Circle color: {label1} – hit count, {label2} – miss count.*
-* *Practice punctuation characters that are specific to a progr...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Bar color: {label1} – hit count, {label2} – miss count, {lab...*
-* *Generate typing lessons from the text of a book. All keys ar...*
-* *Horizontal axis: lesson number. Vertical axis: typing speed ...*
-* *<a>Benford’s law</a> is an observation that in many real-lif...*
-* *You don’t have any accuracy streaks. Consider completing a l...*
-* *These are the typing assists which help your preserve your c...*
-* *Horizontal axis: lesson number. Vertical axis: {label1} – ty...*
-* *Horizontal axis: lesson number. Vertical axis: {label1} – ty...*
+* *Show each word for:*
+* *Current word briefly*
 * ...
 
 # Finnish
 
 Translated: 208 messages, 2284 words
 
-Untranslated: 128 messages, 2409 words
+Untranslated: 147 messages, 2611 words
 
 * *GO!*
 * *Time*
+* *Never*
+* *Always*
+* *Voice:*
 * *Layouts*
 * *Metrics*
 * *Not set*
@@ -201,24 +381,21 @@ Untranslated: 128 messages, 2409 words
 * *Position*
 * *Practice*
 * *Settings*
+* *Automatic*
+* *Dictation*
 * *Top speed*
 * *Uncertain*
 * *Characters*
+* *Show text:*
 * *Top speed!*
 * *High Scores*
-* *Multiplayer*
-* *Smoothness:*
-* *Play sounds:*
-* *Average speed*
-* *Benford’s law*
-* *Download data*
 * ...
 
 # Faroese
 
 Translated: 44 messages, 583 words
 
-Untranslated: 290 messages, 4097 words
+Untranslated: 309 messages, 4299 words
 
 * *GO!*
 * *Copy*
@@ -229,90 +406,190 @@ Untranslated: 290 messages, 4097 words
 * *Books*
 * *Close*
 * *Font:*
+* *Never*
 * *Reset*
 * *Speed*
 * *Speed*
 * *Visit*
+* *Always*
 * *Errors*
 * *Layout*
 * *Typing*
+* *Voice:*
 * *Zones:*
-* *Account*
-* *Layout:*
-* *Layouts*
 * ...
 
 # French
 
 Translated: 333 messages, 4544 words
 
-Untranslated: 9 messages, 205 words
+Untranslated: 28 messages, 407 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Zones:*
 * *Options*
 * *Volume:*
 * *Position*
 * *Alphabet:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
-* *Above are listed the longest continuous sequences of lessons...*
-* *When you focus on a new key, it is very likely that the spee...*
-* *The target speed is used to measure the confidence level and...*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* ...
 
 # Irish
 
 Translated: 337 messages, 4735 words
 
-Untranslated: 5 messages, 14 words
+Untranslated: 24 messages, 216 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Zones:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Smoothness:*
 * *Sound theme:*
+* *Dictate words*
 * *M|T|W|T|F|S|S*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* ...
 
 # Hebrew
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Croatian
 
 Translated: 337 messages, 4740 words
 
-Untranslated: 5 messages, 9 words
+Untranslated: 24 messages, 211 words
 
 * *Font:*
+* *Never*
 * *Reset*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Multiplayer*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
 * *Premium account price:*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* ...
 
 # Hungarian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Indonesian
 
 Translated: 339 messages, 4744 words
 
-Untranslated: 3 messages, 5 words
+Untranslated: 22 messages, 207 words
 
 * *GO!*
+* *Never*
+* *Always*
+* *Voice:*
 * *Volume:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* ...
 
 # Icelandic
 
 Translated: 95 messages, 1742 words
 
-Untranslated: 240 messages, 2949 words
+Untranslated: 259 messages, 3151 words
 
 * *GO!*
 * *Copy*
@@ -323,46 +600,79 @@ Untranslated: 240 messages, 2949 words
 * *Books*
 * *Close*
 * *Font:*
+* *Never*
 * *Reset*
 * *Retry*
 * *Speed*
 * *Visit*
+* *Always*
 * *Errors*
 * *Typing*
+* *Voice:*
 * *Zones:*
 * *Account*
-* *Layouts*
-* *Lessons*
-* *Metrics*
 * ...
 
 # Italian
 
 Translated: 334 messages, 4738 words
 
-Untranslated: 7 messages, 9 words
+Untranslated: 26 messages, 211 words
 
 * *Font:*
+* *Never*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Account*
 * *Layout:*
 * *Layouts*
 * *Volume:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* ...
 
 # Japanese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Korean
 
 Translated: 145 messages, 1297 words
 
-Untranslated: 195 messages, 3430 words
+Untranslated: 214 messages, 3632 words
 
 * *Copy*
 * *Done*
@@ -370,9 +680,12 @@ Untranslated: 195 messages, 3430 words
 * *Books*
 * *Close*
 * *Font:*
+* *Never*
 * *Reset*
 * *Visit*
+* *Always*
 * *Typing*
+* *Voice:*
 * *Zones:*
 * *Lessons*
 * *Not set*
@@ -381,44 +694,41 @@ Untranslated: 195 messages, 3430 words
 * *Syntax:*
 * *Volume:*
 * *All keys*
-* *Chapters*
-* *Keyboard*
-* *Previous*
 * ...
 
 # Lithuanian
 
 Translated: 305 messages, 3388 words
 
-Untranslated: 34 messages, 1330 words
+Untranslated: 53 messages, 1532 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
 * *Accuracy Streaks*
+* *Dictation options*
 * *Relative Accuracy*
+* *Show each word for:*
+* *Current word briefly*
 * *No accuracy streaks.*
+* *Spoken words briefly*
 * *Practice numbers only.*
+* *Show the next key on the keyboard*
 * *The difference from the average value.*
-* *Download all your typing data in JSON format.*
-* *The detailed statistics regarding your learning progress.*
-* *Permanently delete all of your typing data and reset statist...*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Adjust the number of words in the lesson text. Making lesson...*
-* *Show color coding of the keyboard zones. Use this option to ...*
-* *Are you sure you want to delete all data and reset your prof...*
-* *You don’t have any accuracy streaks. Consider completing a l...*
-* *Highlight a key that must to be pressed next. Use this optio...*
-* *<p>This indicator shows the current subset of letters used t...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
-* *Manually unlock the remaining letters. Use this option if wa...*
-* *Adjust the amount of capital letters added to the lesson tex...*
 * ...
 
 # Mongolian
 
 Translated: 16 messages, 378 words
 
-Untranslated: 316 messages, 4273 words
+Untranslated: 335 messages, 4475 words
 
 * *GO!*
 * *Copy*
@@ -430,273 +740,539 @@ Untranslated: 316 messages, 4273 words
 * *Books*
 * *Close*
 * *Font:*
+* *Never*
 * *Reset*
 * *Retry*
 * *Score*
 * *Speed*
 * *Speed*
 * *Visit*
+* *Always*
 * *Digits*
 * *Errors*
-* *Layout*
-* *Resend*
 * ...
 
 # Norwegian Bokmål
 
 Translated: 211 messages, 2446 words
 
-Untranslated: 126 messages, 2250 words
+Untranslated: 145 messages, 2452 words
 
 * *Done*
 * *Help*
 * *Books*
 * *Font:*
+* *Never*
 * *Speed*
+* *Always*
+* *Voice:*
 * *Account*
 * *Accuracy*
 * *Settings*
 * *Alphabet:*
+* *Automatic*
+* *Dictation*
 * *Examples:*
 * *All sounds*
 * *Daily goal*
 * *Last speed*
+* *Show text:*
 * *Custom text*
-* *Daily goal:*
-* *Smoothness:*
-* *Whitespace:*
-* *Cursor shape:*
-* *Learning rate*
-* *No whitespace*
 * ...
 
 # Nepali
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Dutch
 
 Translated: 333 messages, 4736 words
 
-Untranslated: 8 messages, 11 words
+Untranslated: 27 messages, 213 words
 
+* *Never*
 * *Score*
+* *Always*
+* *Voice:*
 * *Zones:*
 * *Account*
 * *Letters*
 * *Volume:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Multiplayer*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
 * *Premium account*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* ...
 
 # Polish
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Brazilian Portuguese
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 23 messages, 208 words
 
+* *Never*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Layout:*
 * *Layouts*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* ...
 
 # European Portuguese
 
 Translated: 319 messages, 4618 words
 
-Untranslated: 21 messages, 109 words
+Untranslated: 40 messages, 311 words
 
 * *Books*
+* *Never*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Zones:*
 * *Layout:*
 * *Layouts*
 * *Volume:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Top score!*
 * *Top speed!*
 * *Sound theme:*
 * *Top accuracy*
+* *Dictate words*
+* *Speech speed:*
 * *Explain charts*
-* *Key sounds only*
-* *Average accuracy*
-* *Relative Accuracy*
-* *Repeat each word:*
-* *Daily goal reached!*
-* *New letter unlocked!*
-* *Premium account price:*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Repeat each word a number of times. Type a word for the firs...*
+* *Words at once:*
 * ...
 
 # Romanian
 
 Translated: 298 messages, 3587 words
 
-Untranslated: 37 messages, 1118 words
+Untranslated: 56 messages, 1320 words
 
 * *Font:*
+* *Never*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Zones:*
 * *Account*
 * *Layout:*
 * *Layouts*
+* *Automatic*
+* *Dictation*
 * *Translate*
+* *Show text:*
 * *Multiplayer*
 * *Sound theme:*
 * *Top accuracy*
+* *Dictate words*
+* *Speech speed:*
 * *Forgive errors*
-* *Key sounds only*
-* *Average accuracy*
-* *Relative Accuracy*
-* *Repeat each word:*
-* *Start in {countDown}*
-* *Premium account price:*
-* *Enter full-screen mode.*
-* *<h1>Connecting to Server...</h1><p>Establishing connection t...*
-* *<p>The precise meaning of each indicator color is given in t...*
+* *Words at once:*
 * ...
 
 # Russian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Slovak
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 21 messages, 206 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Syntax:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* ...
 
 # Slovenian
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 21 messages, 206 words
 
 * *Font:*
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* ...
 
 # Albanian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Swedish
 
 Translated: 338 messages, 4743 words
 
-Untranslated: 4 messages, 6 words
+Untranslated: 23 messages, 208 words
 
+* *Never*
+* *Always*
 * *Layout*
+* *Voice:*
 * *Layout:*
 * *Syntax:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* ...
 
 # Thai
 
 Translated: 329 messages, 4635 words
 
-Untranslated: 11 messages, 92 words
+Untranslated: 30 messages, 294 words
 
+* *Never*
+* *Always*
+* *Voice:*
 * *Zones:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
 * *Sound theme:*
 * *Top accuracy*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
 * *Average accuracy*
+* *Dictation options*
 * *Relative Accuracy*
 * *Repeat each word:*
-* *Premium account price:*
-* *This is a histogram of the accuracies of all users, and your...*
-* *Repeat each word a number of times. Type a word for the firs...*
-* *See how accurate you type relative to other users. The highe...*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* ...
 
 # Turkish
 
 Translated: 227 messages, 2126 words
 
-Untranslated: 110 messages, 2568 words
+Untranslated: 129 messages, 2770 words
 
 * *Books*
 * *Font:*
+* *Never*
+* *Always*
+* *Voice:*
 * *Zones:*
 * *Metrics*
 * *Preview*
 * *Sign-In*
 * *Syntax:*
 * *Alphabet:*
+* *Automatic*
+* *Dictation*
 * *Box cursor*
+* *Show text:*
 * *Line cursor*
 * *Source code*
 * *Whitespace:*
 * *Block cursor*
 * *Top accuracy*
-* *No whitespace*
-* *Smooth cursor*
-* *Bar whitespace*
-* *Emulate layout*
-* *Explain charts*
-* *Highlight keys*
 * ...
 
 # Ukrainian
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Vietnamese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Simplified Chinese
 
 Translated: 340 messages, 4739 words
 
-Untranslated: 2 messages, 10 words
+Untranslated: 21 messages, 212 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
 * *M|T|W|T|F|S|S*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* ...
 
 # Traditional Chinese
 
 Translated: 341 messages, 4746 words
 
-Untranslated: 1 messages, 3 words
+Untranslated: 20 messages, 205 words
 
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* *If enabled, the words are spoken aloud before you type them,...*
 
 # Chinese (Taiwan)
 
 Translated: 340 messages, 4745 words
 
-Untranslated: 2 messages, 4 words
+Untranslated: 21 messages, 206 words
 
 * *GO!*
+* *Never*
+* *Always*
+* *Voice:*
+* *Automatic*
+* *Dictation*
+* *Show text:*
+* *Dictate words*
+* *Speech speed:*
+* *Words at once:*
 * *Key sounds only*
+* *Dictation options*
+* *Show each word for:*
+* *Current word briefly*
+* *Spoken words briefly*
+* *Show the next key on the keyboard*
+* *The number of words which are spoken at once. You have to re...*
+* *Your browser has no voice for the language of the lesson. Yo...*
+* *Choose whether you can see the text before you type it. A hi...*
+* *The virtual keyboard normally highlights the next key to pre...*
+* ...

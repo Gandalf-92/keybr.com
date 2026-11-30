@@ -29,6 +29,9 @@ export const Controller = memo(function Controller({
     state,
     handleResetLesson,
     handleSkipLesson,
+    handleFocusChange,
+    handleRepeatDictation,
+    handlePeekDictation,
     handleKeyDown,
     handleKeyUp,
     handleInput,
@@ -37,9 +40,14 @@ export const Controller = memo(function Controller({
     ["Ctrl+ArrowLeft"]: handleResetLesson,
     ["Ctrl+ArrowRight"]: handleSkipLesson,
     ["Escape"]: handleResetLesson,
+    ["Alt+ArrowUp"]: handleRepeatDictation,
+    ["Alt+ArrowDown"]: handlePeekDictation,
   });
   useWindowEvent("focus", handleResetLesson);
-  useWindowEvent("blur", handleResetLesson);
+  useWindowEvent("blur", () => {
+    handleFocusChange(false); // Stop speaking before the lesson is reset.
+    handleResetLesson();
+  });
   useDocumentEvent("visibilitychange", handleResetLesson);
   return (
     <Presenter
@@ -48,6 +56,7 @@ export const Controller = memo(function Controller({
       depressedKeys={state.depressedKeys}
       onResetLesson={handleResetLesson}
       onSkipLesson={handleSkipLesson}
+      onFocusChange={handleFocusChange}
       onKeyDown={handleKeyDown}
       onKeyUp={handleKeyUp}
       onInput={handleInput}
@@ -61,6 +70,8 @@ function useLessonState(
 ) {
   const keyboard = useKeyboard();
   const timeout = useTimeout();
+  const dictationTimeout = useTimeout();
+  const focusRef = useRef(false); // Survives new LessonState instances.
   const [key, setKey] = useState(0); // Creates new LessonState instances.
   const [, setLines] = useState<LineList>({ text: "", lines: [] }); // Forces UI update.
   const [, setDepressedKeys] = useState<readonly KeyId[]>([]); // Forces UI update.
@@ -71,25 +82,52 @@ function useLessonState(
 
   return useMemo(() => {
     // New lesson.
-    const state = new LessonState(progress, (result, textInput) => {
-      setKey(key + 1);
-      lastLessonRef.current = makeLastLesson(result, textInput.steps);
-      onResultRef.current(result);
-    });
+    const state = new LessonState(
+      progress,
+      (result, textInput) => {
+        setKey(key + 1);
+        lastLessonRef.current = makeLastLesson(result, textInput.steps);
+        onResultRef.current(result);
+      },
+      focusRef.current,
+    );
     state.lastLesson = lastLessonRef.current;
-    setLines(state.lines);
+    const updateLines = () => {
+      // The dictation shows words for a limited time,
+      // so the lines may change again without any input.
+      const delay = state.update();
+      setLines(state.lines);
+      if (delay != null) {
+        dictationTimeout.schedule(updateLines, delay);
+      } else {
+        dictationTimeout.cancel();
+      }
+    };
+    updateLines();
     setDepressedKeys(state.depressedKeys);
     const handleResetLesson = () => {
       state.resetLesson();
-      setLines(state.lines);
+      updateLines();
       setDepressedKeys((state.depressedKeys = []));
       timeout.cancel();
     };
     const handleSkipLesson = () => {
       state.skipLesson();
-      setLines(state.lines);
+      updateLines();
       setDepressedKeys((state.depressedKeys = []));
       timeout.cancel();
+    };
+    const handleFocusChange = (focus: boolean) => {
+      focusRef.current = focus;
+      state.setFocus(focus);
+      updateLines();
+    };
+    const handleRepeatDictation = () => {
+      state.repeatDictation();
+    };
+    const handlePeekDictation = () => {
+      state.peekDictation();
+      updateLines();
     };
     const playSounds = makeSoundPlayer(state.settings);
     const { onKeyDown, onKeyUp, onInput } = emulateLayout(
@@ -109,7 +147,7 @@ function useLessonState(
         onInput: (event) => {
           state.lastLesson = null;
           const feedback = state.onInput(event);
-          setLines(state.lines);
+          updateLines();
           playSounds(feedback);
           timeout.schedule(handleResetLesson, 10000);
         },
@@ -119,9 +157,12 @@ function useLessonState(
       state,
       handleResetLesson,
       handleSkipLesson,
+      handleFocusChange,
+      handleRepeatDictation,
+      handlePeekDictation,
       handleKeyDown: onKeyDown,
       handleKeyUp: onKeyUp,
       handleInput: onInput,
     };
-  }, [progress, keyboard, timeout, key]);
+  }, [progress, keyboard, timeout, dictationTimeout, key]);
 }

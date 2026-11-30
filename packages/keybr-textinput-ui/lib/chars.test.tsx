@@ -163,3 +163,32 @@ test("render special chars", () => {
     ],
   );
 });
+
+test("render hidden chars", () => {
+  deepEqual(
+    renderChars(textDisplaySettings, [
+      { codePoint: /* "a" */ 0x0061, attrs: Attr.Hit },
+      { codePoint: /* "x" */ 0x0078, attrs: Attr.Cursor | Attr.Hidden },
+      { codePoint: /* "y" */ 0x0079, attrs: Attr.Normal | Attr.Hidden },
+      { codePoint: /* " " */ 0x0020, attrs: Attr.Normal | Attr.Hidden },
+    ]),
+    [
+      <span
+        key={0}
+        className={undefined}
+        style={{ color: "var(--textinput--hit__color)" }}
+      >
+        a
+      </span>,
+      <span key={1} className="cursor hidden" style={{ color: "transparent" }}>
+        x
+      </span>,
+      <span key={2} className={undefined} style={{ color: "transparent" }}>
+        y
+      </span>,
+      <span key={3} className={undefined} style={{ color: "transparent" }}>
+        {"\uE000"}
+      </span>,
+    ],
+  );
+});

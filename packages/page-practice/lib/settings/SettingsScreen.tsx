@@ -16,6 +16,7 @@ import { mdiCheckCircle, mdiDeleteForever } from "@mdi/js";
 import { useState } from "react";
 import { FormattedMessage, useIntl } from "react-intl";
 import { views } from "../views.tsx";
+import { DictationSettings } from "./DictationSettings.tsx";
 import { ExplainSettings } from "./ExplainSettings.tsx";
 import { KeyboardSettings } from "./KeyboardSettings.tsx";
 import { LessonSettings } from "./LessonSettings.tsx";
@@ -64,6 +65,13 @@ function Content({ onSubmit }: { readonly onSubmit: () => void }) {
           <FormattedMessage id="t_Typing" defaultMessage="Typing" />
         </Header>
         <TypingSettings />
+
+        <Spacer size={5} />
+
+        <Header level={1}>
+          <FormattedMessage id="t_Dictation" defaultMessage="Dictation" />
+        </Header>
+        <DictationSettings />
 
         <Spacer size={5} />
 

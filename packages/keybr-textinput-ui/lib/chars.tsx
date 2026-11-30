@@ -75,11 +75,22 @@ function specialChar(whitespaceStyle: WhitespaceStyle, codePoint: CodePoint) {
 }
 
 function getClassName({ attrs }: { readonly attrs: Attr }) {
-  return attrs === Attr.Cursor ? styles.cursor : undefined;
+  switch (attrs) {
+    case Attr.Cursor:
+      return styles.cursor;
+    case Attr.Cursor | Attr.Hidden:
+      return `${styles.cursor} ${styles.hidden}`;
+    default:
+      return undefined;
+  }
 }
 
 const cursorSelector = `.${styles.cursor}`;
 
 export function findCursor(container: HTMLElement): HTMLElement | null {
   return container.querySelector<HTMLElement>(cursorSelector) ?? null;
+}
+
+export function isHidden(element: HTMLElement): boolean {
+  return element.classList.contains(styles.hidden);
 }

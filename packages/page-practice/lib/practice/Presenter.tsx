@@ -24,6 +24,7 @@ type Props = {
   readonly depressedKeys: readonly KeyId[];
   readonly onResetLesson: () => void;
   readonly onSkipLesson: () => void;
+  readonly onFocusChange?: (focus: boolean) => void;
   readonly onKeyDown: (ev: IKeyboardEvent) => void;
   readonly onKeyUp: (ev: IKeyboardEvent) => void;
   readonly onInput: (ev: IInputEvent) => void;
@@ -223,6 +224,7 @@ export class Presenter extends PureComponent<Props, State> {
         focus: true,
       },
       () => {
+        this.props.onFocusChange?.(true);
         this.props.onResetLesson();
       },
     );
@@ -234,6 +236,7 @@ export class Presenter extends PureComponent<Props, State> {
         focus: false,
       },
       () => {
+        this.props.onFocusChange?.(false);
         this.props.onResetLesson();
       },
     );

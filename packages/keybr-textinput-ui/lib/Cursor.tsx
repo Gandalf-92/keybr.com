@@ -9,7 +9,7 @@ import {
   type CSSProperties,
   type ReactNode,
 } from "react";
-import { findCursor } from "./chars.tsx";
+import { findCursor, isHidden } from "./chars.tsx";
 import { getCursorStyle } from "./styles.ts";
 
 export class Cursor extends Component<{
@@ -76,7 +76,8 @@ export class Cursor extends Component<{
 
     switch (caretShapeStyle) {
       case CaretShapeStyle.Block:
-        cursor.textContent = char.textContent;
+        // Do not let the block cursor reveal a hidden character.
+        cursor.textContent = isHidden(char) ? "\u00A0" : char.textContent;
         style.display = "block";
         style.borderWidth = "";
         style.width = "";
